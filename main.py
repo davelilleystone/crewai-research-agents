@@ -1,6 +1,10 @@
-def main():
-    print("Hello from crewai-two-agent-researcher!")
 
+from dotenv import load_dotenv
+from openai import OpenAI
+from src.utils import check_api_key
 
-if __name__ == "__main__":
-    main()
+# load environment variables
+load_dotenv()
+
+check_api_key('OPENAI_API_KEY')
+check_api_key('GEMINI_API_KEY')
